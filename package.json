@@ -10,8 +10,8 @@
     "start": "next start",
     "test": "echo \"Write tests! -> https://gatsby.app/unit-testing\"",
     "lint": "eslint .",
-    "deploy": "echo 'TODO'",
-    "clear": "aws-cloudfront-invalidate E3F8GWSN58Z7FI"
+    "deploy": "aws s3 sync out/ s3://www.heyparkerj.com --delete && npm run clear",
+    "clear": "aws cloudfront create-invalidation --distribution-id E3F8GWSN58Z7FI --paths '/*'"
   },
   "dependencies": {
     "@types/react-dom": "18.2.1",

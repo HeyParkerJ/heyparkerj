@@ -10,3 +10,19 @@
 
   min-height: 100vh;
 }
+
+.content {
+  flex: 1;
+}
+
+.footer {
+  display: flex;
+  gap: 1.5rem;
+  padding: 2rem 0 1.5rem 0;
+}
+
+.footerLink {
+  color: #e8ae53;
+  text-decoration: none;
+  font-size: 1.1rem;
+}

@@ -11,17 +11,20 @@ const index = () => (
       <Image src={image} className={styles.image} alt="" />
       <p>
         <strong>My name is Parker Johnson, and I build software.</strong>{" "}
-        Currently, I&apos;m helping{" "}
+        I&apos;m a Senior Full Stack Engineer at{" "}
         <a
-          href="https://www.nwea.org/"
+          href="https://ibotta.com/"
           target="_blank"
           rel="noreferrer"
           className={styles.link}
         >
-          NWEA
+          Ibotta
         </a>{" "}
-        improve their reporting landscape to help teachers and principals better
-        understand student performance.
+        in Denver, where I build internal tools and partner-facing products
+        with TypeScript, React, and Next.js. Lately that means turning
+        spreadsheet-and-five-tools workflows into single, fast web apps, and
+        setting up the testing and delivery practices that keep them safe to
+        change.
       </p>
       <br />
       <br />
