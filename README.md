@@ -1,3 +1,7 @@
+# heyparkerj.com
+
+My personal site, built with Next.js as a static export. Every push to `master` builds it and deploys `out/` to the `www.heyparkerj.com` S3 bucket through the Auto Deploy workflow, which can also be run by hand from the Actions tab.
+
 <!-- AUTO-GENERATED-CONTENT:START (STARTER) -->
 <p align="center">
   <a href="https://www.gatsbyjs.org">
