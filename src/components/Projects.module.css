@@ -1,8 +1,13 @@
 @value colors: '@/styles/colors.module.css';
 @value orangeText, whiteText, cream from colors;
 
+.items {
+  padding: 0;
+  margin: 0;
+}
+
 .list {
-  margin: 0 1rem 0 0rem;
+  margin: 0;
   list-style: none;
   color: whiteText;
 }
@@ -12,10 +17,23 @@
   margin-left: 0.5rem;
 }
 
+/* The GitHub mark is black; lighten it so it shows on the dark background */
+.ghLink img {
+  filter: invert(1) opacity(0.8);
+  vertical-align: middle;
+}
+
+.icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
 .divider {
-  border-color: #229da6;
-  width: 75%;
-  margin: 1rem auto 1rem auto;
+  border: 0;
+  border-top: 1px solid #229da6;
+  opacity: 0.5;
+  margin: 1.25rem 0;
 }
 
 .header {

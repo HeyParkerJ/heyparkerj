@@ -164,7 +164,7 @@ const Projects = () => (
     {sections.map((section) => (
       <div key={section.heading}>
         <h2 className={styles.sectionHeader}>{section.heading}</h2>
-        <ul>
+        <ul className={styles.items}>
           {section.projects.map((project, idx) => {
             const iconsForThisItem = project.icons
               ? project.icons.map((icon) => ({ url: icons[icon], name: icon }))

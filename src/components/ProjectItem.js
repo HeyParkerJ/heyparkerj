@@ -16,7 +16,7 @@ const ProjectItem = (props) => (
           />
         </a>
       </h2>
-      <div key={`div2-${props.title}`}>
+      <div key={`div2-${props.title}`} className={styles.icons}>
         {props.icons
           ? props.icons.map((icon) => {
               return (

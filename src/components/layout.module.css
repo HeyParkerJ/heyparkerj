@@ -1,8 +1,9 @@
 .layout {
   background-color: #393f4d;
   margin: 0rem auto;
+  box-sizing: border-box;
   max-width: 50rem;
-  padding: 0 5rem;
+  padding: 0 clamp(1rem, 6vw, 5rem);
   /* background-color: #393939; */
 
   display: flex;
@@ -19,6 +20,7 @@
   display: flex;
   gap: 1.5rem;
   padding: 2rem 0 1.5rem 0;
+  margin-top: 2rem;
 }
 
 .footerLink {

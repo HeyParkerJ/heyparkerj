@@ -26,3 +26,20 @@
   color: whiteText;
   font-size: 18px;
 }
+
+/* Keep the photo beside the intro, and start the rest below it */
+.rest {
+  clear: both;
+  padding-top: 1rem;
+}
+
+@media (max-width: 600px) {
+  .image {
+    float: none;
+    display: block;
+    width: 100%;
+    max-width: 14rem;
+    height: auto;
+    margin: 1rem 0;
+  }
+}
