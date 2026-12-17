@@ -1,6 +1,6 @@
 import React from "react";
 import Layout from "../components/layout";
-import image from "./parker3.png";
+import image from "./parker-github.jpg";
 import Image from "next/image";
 
 import * as styles from "./index.module.css";

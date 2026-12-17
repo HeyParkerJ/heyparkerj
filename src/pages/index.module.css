@@ -14,10 +14,10 @@
 
 .image {
   width: 12rem;
-  height: 11rem;
+  height: 12rem;
+  object-fit: cover;
   border-radius: 8%;
   margin: 1rem 1rem 1rem 0;
-  filter: grayscale(30%);
   float: left;
 }
 
